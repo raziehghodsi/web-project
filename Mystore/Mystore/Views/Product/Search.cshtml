@@ -1,0 +1,34 @@
+﻿@model List<BE.Product>
+@{
+    Layout = null;
+}
+      <table  class="table">
+                                                    <thead>
+                                                         <tr>                                                           
+                                                            <th>نام محصول</th>
+                                                            <th>دسته بندی محصول </th>
+                                                            <th>قیمت</th>
+                                                            <th>تصویر</th>                                                           
+                                                            <th>فرمان</th>                                                           
+                                                        </tr>
+                                                    </thead>
+
+                                                    <tbody>
+                                                       @foreach(BE.Product i in ViewBag.products)
+                                                        {
+                                                      <tr>               
+                                                            <th style="display:none">@i.id</th>                                           
+                                                            <th>@i.name</th>
+                                                            <th>@i.category</th>
+                                                            <th>@i.price</th>
+                                                            <th><img src="~/images/product/@i.pic" style="width:50px;height=50px;" ></th>
+                                                            <th>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 modal-trigger btt" href="#modal1">
+                                                                <i class="material-icons">open_in_new</i>                                                             
+                                                              </a>                                                   
+                                                            </th>
+                                                      </tr>
+                                                        }
+                                                                                                                                  
+                                                    </tbody>                                                   
+      </table>

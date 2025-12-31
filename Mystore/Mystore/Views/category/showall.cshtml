@@ -1,0 +1,199 @@
+﻿@model List<BE.category>
+@{
+    ViewData["Title"] = "showall";
+    Layout = "~/Views/Shared/_Layout_admin.cshtml";
+}
+ @section pre{
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
+    <meta name="description" content="Materialize is a Material Design Admin Template,It's modern, responsive and based on Material Design by Google.">
+    <meta name="keywords" content="materialize, admin template, dashboard template, flat admin template, responsive admin template, eCommerce dashboard, analytic dashboard">
+    <meta name="author" content="ThemeSelect">
+    <title>جدول داده | متریالایز - داشبورد ادمین متریالایز</title>
+    <link rel="apple-touch-icon" href="~/images/favicon/apple-touch-icon-152x152.png">
+    <link rel="shortcut icon" type="image/x-icon" href="~/images/favicon/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- BEGIN: VENDOR CSS-->
+    <link rel="stylesheet" type="text/css" href="~/vendors/vendors.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/flag-icon/css/flag-icon.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/extensions/responsive/css/responsive.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/css/select.dataTables.min.css">
+    <!-- END: VENDOR CSS-->                      
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/style-rtl.css">
+    <!-- BEGIN: Page Level CSS-->                
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/themes/vertical-dark-menu-template/materialize.css">
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/themes/vertical-dark-menu-template/style.css">
+    <link rel="stylesheet" type="text/css" href="~/css/pages/data-tables.css">
+    <!-- END: Page Level CSS-->                  
+    <!-- BEGIN: Custom CSS-->                    
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/custom/custom.css">
+    <!-- END: Custom CSS-->
+    <style>
+       /* .dataTables_length{
+            display:none;
+        }*/
+    </style>
+    }
+  <div class="row">
+                            <div class="col s12">
+                                <div class="card">
+                                    <div class="card-content">
+                                        <h4 class="card-title">گزینه های طول صفحه</h4>
+
+
+                                        
+  <!-- دکمه باز کننده مدال -->
+  <!-- بدنه مدال -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <h4>سربرگ مدال</h4>
+     
+                                        <div id="html-view-validations">
+                                            <form asp-action="update" class="formValidate0" method="post" enctype="multipart/form-data">
+                                                <div class="row">
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">نام دسته</label>
+                                                        <input class="validate" required id="txt1" name="name" type="text">
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">نام زیر دسته</label>
+                                                        <input class="validate" required id="txt2" name="category" type="text">
+                                                    </div>                                                                                               
+                                                    <div class="input-field col s12">
+                                                        <button class="btn waves-effect waves-light right" type="submit" name="action">ارسال
+                                                            <i class="material-icons right">send</i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                  </div>
+    </div>
+  
+
+
+                                        <div class="row">
+                                            <div class="col s12">
+
+    
+    <input type="text" id="searchTextBox" name="searchpro" />                         
+ <button class="btn btn-primary btn-block" id="searchBtn" >search</button>
+ 
+                                                 <div id="placeholder">
+                                                     <table  class="table">
+                                                    <thead>
+                                                         <tr>                                                        
+                                                            <th>عنوان</th>
+                                                            <th>دسته بندی محصول </th>                                                          
+                                                            <th>دسته بندی محصول </th>                                                          
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                    @foreach(BE.category i in Model)
+
+                                                        {
+                                                      <tr>               
+                                                            <td style="display:none">@i.id</td>                                           
+                                                            <td>@i.title</td>
+                                                            <td>@i.subtitle</td>  
+                                                            <td>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 btt modal-trigger" href="#modal1" >
+                                                                <i class="material-icons">open_in_new</i>                                                             
+                                                              </a>                                                   
+                                                            </td>
+                                                     </tr>
+                                                         }
+                                                                                                             
+                                </tbody>                                                   
+                            </table>
+                           </div>
+
+
+                            <div class="dataTables_paginate paging_simple_number s" id="multi_select_paginate">
+                                <a class="paginate_button previous disabled" aria-controls="multi select" data-dt-idx="0" tabindex="-1" id="multi-select_previous">قبلی                    
+                                </a>
+                                <span>
+                                    @{
+                                        BLL.bllproduct blp= new BLL.bllproduct();
+                                        int f = blp.gettotal();
+                                        int count;
+                                        if (f % 10 == 0) count = f / 10;
+                                        else count= (f / 10) + 1;
+                                        for(var i = 0; i < count; i++)
+                                        {
+            <a class="paginate-button" aria-controls="multi-select" data-dt-idx=@i tabindex="0" href=@Url.Action("getskip","Product",new{c=i})>@i</a>
+  
+                                        }
+
+                                    }
+</span>
+       <a class="paginate_button next" aria-controls="multi-select" data-dt-idx="7" tabindex="0" id="multi-select_next">بعدی</a>
+
+
+</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+ 
+ 
+    
+  
+
+
+
+ @section script
+ {
+
+    <script src="~/vendors/data-tables/js/jquery.dataTables.min.js"></script>
+    <script src="~/vendors/data-tables/extensions/responsive/js/dataTables.responsive.min.js"></script>
+    <script src="~/vendors/data-tables/js/dataTables.select.min.js"></script>    
+    <script src="~/js/scripts/data-tables.js"></script>
+    <script src="~/js/scripts/ui-chips.js"></script>
+    <script src="~/js/scripts/advance-ui-modals.js"></script>
+
+
+    <script>
+          //$(document).ready(function myfunction()
+          //{
+          //    $(".btt").click(function(){                
+
+
+          //    var currentrow=$(this).closest("tr");
+          //    $("#txt1").val(currentrow.find("td:eq(0)").text());
+          //    $("#txt2").val(currentrow.find("td:eq(1)").text());
+          //    $("#txt3").val(currentrow.find("td:eq(2)").text());
+          
+          
+
+          //    });
+          //});
+           
+           $(document).ready(function myfunction(){
+          
+          $("#searchBtn").click(function(){
+
+                 
+                   $.ajax({
+                   url:"/Category/search",       
+                   data:{searchcategory:$("#searchTextBox").val()},
+                   type:"get",
+
+                   success:function(data)
+                   {
+                   $("#placeholder").html(data);
+                   
+                    }
+     
+            });
+          });                                 
+         });
+    </script>
+}          
+          
+    

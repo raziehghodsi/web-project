@@ -1,0 +1,31 @@
+﻿@model List<Microsoft.AspNetCore.Identity.IdentityRole>
+@{
+    ViewData["Title"]="Index";
+}
+<a asp-controller="ManageRole" asp-actions="AddRole" class="btn btn-primary">AddRole</a>
+
+@if (!Model.Any())
+{
+   <h1>نقشی پیدا نشد</h1> 
+}
+else{
+    for (var i = 0; i < Model.Count; i++)
+    {
+        <div class="cart mt-2">
+            <div class="cart-body">
+                Role Name:<b>@Model[i].Name</b>
+            </div>
+            <div class="cart footer">
+                <form asp-controoler="ManageRole" asp-action="DeleteRole" method="post" asp-route-id="@Model[i].Id">
+
+                <a asp-controoler="ManageRole" asp-action="EditRole" method="post" asp-route-id="@Model[i].Id"
+                    class="btn btn-primary">Edit</a>
+
+                <button type="submit" class="btn btn-danger">Delete</button>
+                </form>
+            </div>
+
+        </div>
+        
+    }
+}

@@ -1,0 +1,39 @@
+C:\Users\SAM-TECH\source\repos\Mystore\BE\bin\Debug\netcoreapp3.1\BE.deps.json
+C:\Users\SAM-TECH\source\repos\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.json
+C:\Users\SAM-TECH\source\repos\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.dev.json
+C:\Users\SAM-TECH\source\repos\Mystore\BE\bin\Debug\netcoreapp3.1\BE.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BE\bin\Debug\netcoreapp3.1\BE.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.AssemblyReference.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfoInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.CoreCompileInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BE\obj\Debug\netcoreapp3.1\BE.genruntimeconfig.cache
+D:\نسخه1 آبانmystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.deps.json
+D:\نسخه1 آبانmystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.json
+D:\نسخه1 آبانmystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.dev.json
+D:\نسخه1 آبانmystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه1 آبانmystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.AssemblyReference.cache
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfoInputs.cache
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.CoreCompileInputs.cache
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.dll
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه1 آبانmystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.genruntimeconfig.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.deps.json
+D:\نسخه2 آبان ماه mystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.json
+D:\نسخه2 آبان ماه mystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.runtimeconfig.dev.json
+D:\نسخه2 آبان ماه mystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BE\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.AssemblyReference.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfoInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.AssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.csproj.CoreCompileInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BE\obj\Debug\netcoreapp3.1\BE.genruntimeconfig.cache

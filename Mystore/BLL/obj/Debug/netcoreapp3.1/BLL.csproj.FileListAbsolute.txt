@@ -1,0 +1,54 @@
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.deps.json
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.json
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.dev.json
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.AssemblyReference.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfoInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CoreCompileInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CopyComplete
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.genruntimeconfig.cache
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.deps.json
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.json
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.dev.json
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه1 آبانmystore\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.AssemblyReference.cache
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfoInputs.cache
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CoreCompileInputs.cache
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CopyComplete
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه1 آبانmystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.genruntimeconfig.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.deps.json
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.json
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.runtimeconfig.dev.json
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.AssemblyReference.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfoInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.AssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CoreCompileInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.csproj.CopyComplete
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\BLL\obj\Debug\netcoreapp3.1\BLL.genruntimeconfig.cache

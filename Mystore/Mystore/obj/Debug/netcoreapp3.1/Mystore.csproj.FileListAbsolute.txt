@@ -1,0 +1,488 @@
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.Development.json
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.json
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.exe
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.deps.json
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.json
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.dev.json
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.AsyncInterfaces.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.HashCode.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.0\System.Runtime.Caching.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.0\System.Runtime.Caching.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.AssemblyReference.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfoInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CoreCompileInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\staticwebassets\Mystore.StaticWebAssets.Manifest.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.input.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.output.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorCoreGenerate.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\getall.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Components\Products\_Products.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Index.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Privacy.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Index.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\create.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\P.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Search.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Show.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\show2.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\showall.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Error.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout_admin.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_ValidationScriptsPartial.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewImports.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewStart.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.Views.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CopyComplete
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.dll
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.genruntimeconfig.cache
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\create.cshtml.g.cs
+C:\Users\SAM-TECH\source\repos\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Indexsearchpro.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.json
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.exe
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.deps.json
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.json
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.dev.json
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.AsyncInterfaces.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.HashCode.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.0\System.Runtime.Caching.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.0\System.Runtime.Caching.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.AssemblyReference.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfoInputs.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CoreCompileInputs.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.MvcApplicationPartsAssemblyInfo.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\staticwebassets\Mystore.StaticWebAssets.Manifest.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.input.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.output.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorCoreGenerate.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\create.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\edit.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\getall.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Components\Products\_Products.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Index.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Privacy.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Index.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\create.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Search.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\showall.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Error.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout_admin.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewImports.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewStart.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.Views.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CopyComplete
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.pdb
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.genruntimeconfig.cache
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Components\ListCompani\Default.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\details.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account\Register.cshtml.g.cs
+D:\نسخه1 آبانmystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account\login.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.Development.json
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\appsettings.json
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.exe
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.deps.json
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.json
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.runtimeconfig.dev.json
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Mystore.Views.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\AspNetCore.Identity.MongoDbCore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\DnsClient.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\EntityFramework.SqlServer.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\EntityFramework.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNet.Identity.Core.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNet.Identity.EntityFramework.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.Internal.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Cryptography.KeyDerivation.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Identity.EntityFrameworkCore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.AspNetCore.Razor.Language.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.AsyncInterfaces.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Bcl.HashCode.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Razor.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.CodeAnalysis.Workspaces.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Data.SqlClient.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.AutoHistory.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Design.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.Relational.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Caching.Abstractions.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Configuration.Binder.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Core.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Identity.Stores.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Logging.Abstractions.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Options.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Extensions.Primitives.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.Identity.Client.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Contracts.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Core.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\dotnet-aspnet-codegenerator-design.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.EntityFrameworkCore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Templating.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGeneration.Utils.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Microsoft.VisualStudio.Web.CodeGenerators.Mvc.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\MongoDB.Bson.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\MongoDB.Driver.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\MongoDB.Driver.Core.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\MongoDbGenericRepository.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\Newtonsoft.Json.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\NuGet.Frameworks.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\SE.EntityFrameworkCore.UnitOfWork.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\SharpCompress.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.AttributedModel.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Convention.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Hosting.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.Runtime.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Composition.TypedParts.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Configuration.ConfigurationManager.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Runtime.Caching.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\System.Security.Cryptography.ProtectedData.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\Microsoft.Data.SqlClient.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.0\System.Runtime.Caching.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.0\System.Runtime.Caching.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\runtimes\win\lib\netstandard2.0\System.Security.Cryptography.ProtectedData.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\BLL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.AssemblyReference.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.Properties.Resources.resources
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.GenerateResource.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfoInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.AssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CoreCompileInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.MvcApplicationPartsAssemblyInfo.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorAssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\staticwebassets\Mystore.StaticWebAssets.Manifest.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.input.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.TagHelpers.output.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorCoreGenerate.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account\Login.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account\Register.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account_Admin\LoginAdmin.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Account_Admin\RegisterAdmin.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Cart\Cart.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Cart\Payment1.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\category\Create.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\category\search.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\category\showall.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\create.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\edit.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Compani\getall.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Index.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\PanelAdmin.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Home\Privacy.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\ManageRole\AddRole.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\ManageRole\Index.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\create.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\DetailsProduct.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Index.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\Search.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Product\showall.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Components\Banner\Default.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Components\ListProducts\Default.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Components\MainSlider\Default.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\Error.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_Layout_admin.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Shared\_ValidationScriptsPartial.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewImports.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\_ViewStart.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.RazorTargetAssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.Views.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.csproj.CopyComplete
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.dll
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Mystore.genruntimeconfig.cache
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Payment\Payment.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Cart\Profile1.cshtml.g.cs
+D:\نسخه2 آبان ماه mystore\Mystore\Mystore\obj\Debug\netcoreapp3.1\Razor\Views\Profile\Index.cshtml.g.cs

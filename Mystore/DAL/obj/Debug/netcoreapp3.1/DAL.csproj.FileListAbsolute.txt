@@ -1,0 +1,48 @@
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.deps.json
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.json
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.dev.json
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.dll
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.AssemblyReference.cache
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfoInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfo.cs
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CoreCompileInputs.cache
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CopyComplete
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.dll
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.pdb
+C:\Users\SAM-TECH\source\repos\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.genruntimeconfig.cache
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.deps.json
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.json
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.dev.json
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه1 آبانmystore\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.AssemblyReference.cache
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfoInputs.cache
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfo.cs
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CoreCompileInputs.cache
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CopyComplete
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه1 آبانmystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.genruntimeconfig.cache
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.deps.json
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.json
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.runtimeconfig.dev.json
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.dll
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\bin\Debug\netcoreapp3.1\BE.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.AssemblyReference.cache
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.GeneratedMSBuildEditorConfig.editorconfig
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfoInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.AssemblyInfo.cs
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CoreCompileInputs.cache
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.csproj.CopyComplete
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.dll
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.pdb
+D:\نسخه2 آبان ماه mystore\Mystore\DAL\obj\Debug\netcoreapp3.1\DAL.genruntimeconfig.cache

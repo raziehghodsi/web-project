@@ -1,0 +1,28 @@
+﻿@{
+    Layout = null;
+}
+      <table  class="table">
+                                                    <thead>
+                                                         <tr>                                                           
+                                                            <th>نام دسته</th>
+                                                            <th>نام زیر دسته</th>                                                                                                                 
+                                                        </tr>
+                                                    </thead>
+
+                                                    <tbody>
+                                                       @foreach(BE.category i in ViewBag.category)
+                                                        {
+                                                      <tr>               
+                                                            <th style="display:none">@i.id</th>                                           
+                                                            <th>@i.title</th>
+                                                            <th>@i.subtitle</th>
+                                                            <th>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 modal-trigger btt" href="#modal1">
+                                                                <i class="material-icons">open_in_new</i>                                                             
+                                                              </a>                                                   
+                                                            </th>
+                                                      </tr>
+                                                        }
+                                                                                                                                  
+                                                    </tbody>                                                   
+      </table>

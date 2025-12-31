@@ -1,0 +1,143 @@
+﻿@{
+    ViewData["Title"] = "create";
+    Layout = "~/Views/Shared/_Layout_admin.cshtml";
+}
+@section pre{
+    <link rel="stylesheet" type="text/css" href="~/vendors/dropify/css/dropify.min.css">
+
+}
+
+    
+  <!-- دکمه باز کننده مدال -->
+  <!-- بدنه مدال -->
+  <div id="modal1" class="modal">
+    <div class="modal-content">
+      <h4>سربرگ مدال</h4>
+    
+                        @foreach(BE.Product item in ViewBag.products)
+                        {<div class="col s4">
+                            <label>
+                            <input type="checkbox" name="products" class="form-control tch" value="@item.id" />
+                            <span class="black-text">@item.name @item.category</span>
+                            </label>
+                            </div>
+                        }
+
+    </div>
+    <div class="modal-footer">
+      <button href="#!" class="modal-action modal-close waves-effect waves-green btn-flat" id="btnsave">select</button>
+    </div>
+  </div>
+
+
+                        <div class="row">
+                            <div class="col s12">
+                                <div id="html-validations" class="card card-tabs">
+                                    <div class="card-content">
+                                        <div class="card-title">
+                                            <div class="row">
+                                                <div class="col s12 m6 l10">
+                                                    <h4 class="card-title">افزودن شرکت</h4>
+                                                </div>
+                                                <div class="col s12 m6 l2">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        <div id="html-view-validations">
+                                            <form asp-action="create" asp-controller="Compani" method="post" enctype="multipart/form-data">
+
+                                                <div class="row">
+                                                 
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">نام شرکت</label>
+                                                        <input class="validate" id="name" name="name" type="text"/>
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">کد تجاری</label>
+                                                        <input class="validate" id="codetejari" name="codetejari" type="text"/>
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">سابقه کار</label>
+                                                        <input class="validate" required id="workexprience" name="workexprience" type="text"/>
+                                                    </div>
+                                                      <div class="input-field col s12">
+                                                        <input class="validate" required id="pic" name="pic" type="file">
+                                                    </div>
+                                                    
+                                                 <div > <input hidden id="products" name="products"/></div>
+                                                     
+
+                                                  
+                                                   <div class="row ">
+                                                     
+                                                            <div class="col s12">
+                                                              <label>ویدئو مقدماتی</label>
+                                                              <input name="videointro" type="file" id="input-file-now" class="dropify" data-default-file="" />
+                                                                </div>
+                                                                    </div>
+
+
+
+                                                    <div class="input-field col s12">
+                                                        <button id="ersal" class="btn waves-effect waves-light right" type="submit" name="action">ارسال
+                                                            <i class="material-icons right">send</i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                          <button class="btn btn-large" href="#modal1" id="selectproduct">مدال</button>
+
+
+                        @section script{
+                                <script src="~/vendors/dropify/js/dropify.min.js"></script>
+                                <script src="~/js/scripts/advance-ui-modals.js"></script>                                        
+                                <script src="~/vendors/data-tables/js/jquery.dataTables.min.js"></script>
+                                <script src="~/vendors/data-tables/extensions/responsive/js/dataTables.responsive.min.js"></script>
+                                <script src="~/vendors/data-tables/js/dataTables.select.min.js"></script>
+                                <script src="~/js/scripts/data-tables.js"></script>
+                                <script src="~/js/scripts/form-file-uploads.js"></script>
+
+
+
+
+                                <script>
+                                $(document).ready(function (){
+
+                                    $("#selectproduct").focus(function(){
+
+                                        $("#modal1").modal('open');
+                                    });
+
+                                    $("#btnsave").click(function(){
+
+                                       $("#modal1").modal('close');
+
+                                       var ids= [];
+
+                                       $(":checkbox:checked").each(function(i){
+                                        var checkboxvalue=$(this).val();
+                                        if(checkboxvalue !== "on")
+                                        {
+                                            ids.push(checkboxvalue)
+                                        }
+                                       
+                                       });
+                                      
+
+                                      ids.each(function(i){
+                                               var product=$("#products").val();
+                                         product.push(ids[i]);
+                                        
+                                       })
+                                       });
+
+                                   
+                                });
+                                </script>
+                        
+                        }

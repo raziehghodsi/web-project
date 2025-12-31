@@ -1,0 +1,29 @@
+﻿@model List<BE.compani>
+ <!-- Start Category-Section -->
+                <div class="row mt-3 mb-5">
+                    <div class="col-12">
+                        <div class="category-section dt-sn dt-sl border">
+                            <div class="category-section-title dt-sl">
+                                <h3>بیش از ۱،۵۰۰،۰۰۰ کالا در دسته‌بندی‌های مختلف</h3>
+                            </div>
+                            <div class="category-section-slider dt-sl">
+                                <div class="category-slider owl-carousel">
+                                   
+                                    @foreach (BE.compani item in Model)
+                                   {
+                               
+                                    <div class="item">
+                                        <a href="#" class="promotion-category">
+                                            <img src="~/images/compani/@item.pic" alt="">
+                                            <h4 class="promotion-category-name">@item.name</h4>
+                                            <h6 class="promotion-category-quantity">@item.codetejari</h6>
+                                        </a>
+                                    </div>
+                                    }
+                                   
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <!-- End Category-Section -->

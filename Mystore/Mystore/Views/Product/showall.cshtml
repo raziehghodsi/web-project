@@ -1,0 +1,340 @@
+﻿@model List<BE.Product>
+@{
+    ViewData["Title"] = "showall";
+    Layout = "~/Views/Shared/_Layout_admin.cshtml";
+}
+ @section pre{
+ <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=0, minimal-ui">
+    <meta name="description" content="Materialize is a Material Design Admin Template,It's modern, responsive and based on Material Design by Google.">
+    <meta name="keywords" content="materialize, admin template, dashboard template, flat admin template, responsive admin template, eCommerce dashboard, analytic dashboard">
+    <meta name="author" content="ThemeSelect">
+    <title>جدول داده | متریالایز - داشبورد ادمین متریالایز</title>
+    <link rel="apple-touch-icon" href="~/images/favicon/apple-touch-icon-152x152.png">
+    <link rel="shortcut icon" type="image/x-icon" href="~/images/favicon/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <!-- BEGIN: VENDOR CSS-->
+    <link rel="stylesheet" type="text/css" href="~/vendors/vendors.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/flag-icon/css/flag-icon.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/css/jquery.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/extensions/responsive/css/responsive.dataTables.min.css">
+    <link rel="stylesheet" type="text/css" href="~/vendors/data-tables/css/select.dataTables.min.css">
+    <!-- END: VENDOR CSS-->                      
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/style-rtl.css">
+    <!-- BEGIN: Page Level CSS-->                
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/themes/vertical-dark-menu-template/materialize.css">
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/themes/vertical-dark-menu-template/style.css">
+    <link rel="stylesheet" type="text/css" href="~/css/pages/data-tables.css">
+    <!-- END: Page Level CSS-->                  
+    <!-- BEGIN: Custom CSS-->                    
+    <link rel="stylesheet" type="text/css" href="~/css-rtl/custom/custom.css">
+    <!-- END: Custom CSS-->
+   
+    }
+  <div class="row">
+                            <div class="col s12">
+                                <div class="card">
+                                    <div class="card-content">
+                                        <h4 class="card-title">گزینه های طول صفحه</h4>
+
+
+                                        
+  <!-- دکمه باز کننده مدال -->
+  <!-- بدنه مدال -->
+  <div id="modaledit" class="modal">
+    <div class="modal-content">
+      <h4>بروزرسانی محصولات</h4>
+     
+                                        <div id="html-view-validations">
+                                            <form asp-action="update" class="formValidate" id="edittech" method="post" enctype="multipart/form-data">
+                                                <div class="row">
+                                                     <div class="input-field col s12 hidden">
+                                                        <label for="uname0">شناسه محصول</label>
+                                                        <input class="validate" required="" id="txt0" name="name" type="text">
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">نام محصول</label>
+                                                        <input class="validate" required="" id="txt1" name="name" type="text">
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">دسته بندی</label>
+                                                        <input class="validate" required="" id="txt2" name="category" type="text">
+                                                    </div>
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">قیمت</label>
+                                                        <input class="validate" required="" id="txt3" name="price" type="text">
+                                                    </div>
+                                                  
+                                                    <div class="input-field col s12">
+                                                        <label for="uname0">عکس</label>
+                                                        <input class="validate" required id="txt4" name="pic" type="file">
+                                                    </div>
+                                                
+                                                    <div class="input-field col s12">
+                                                        <button class="btn waves-effect waves-light right iransans modal-action modal-close" type="submit" name="action">ارسال
+                                                            <i class="material-icons right">send</i>
+                                                        </button>
+                                                    </div>
+                                                </div>
+                                            </form>
+                                        </div>
+                                  </div>
+    </div>
+  
+
+    
+
+   
+
+                                        <div class="row">
+                                            <div class="col s12">
+
+    <input type="text" id="searchTextBox" name="searchpro" />                         
+
+
+
+ <button class="btn btn-primary btn-block" id="searchBtn" >search</button>
+ 
+                                                 <div id="placeholder">
+                                                     <table  class="table">
+                                                    <thead>
+                                                         <tr>                                                        
+                                                            <th>نام محصول</th>
+                                                            <th>دسته بندی محصول </th>
+                                                            <th>قیمت</th>
+                                                            <th>تصویر</th>                                                           
+                                                            <th>بروزرسانی</th>                                                           
+                                                            <th>جزئیات</th>                                                           
+                                                            <th>حذف</th>                                                           
+                                                        </tr>
+                                                    </thead>
+                                                    <tbody>
+                                                       @foreach(BE.Product i in Model)
+                                                        {
+                                                      <tr>               
+                                                            <td style="display:none">@i.id</td>                                           
+                                                            <td>@i.name</td>
+                                                            <td>@i.category</td>
+                                                            <td>@i.price</td>
+                                                            <td><img src="~/images/product/@i.pic" style="width:50px;height=50px;" ></td>
+                                                            <td>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 btnedit modal-trigger" href="#modaledit" >
+                                                                <i class="material-icons">open_in_new</i>                                                             
+                                                              </a>                                                   
+                                                            </td>
+                                                            <td>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 btndetails"  asp-controller="Product" asp-action="Detailsproduct" asp-route-id="@i.id" >
+                                                               <i class="material-icons">details</i>
+                                                              </a>                                                 
+                                                            </td>
+                                                             <td>
+                                                              <a class="mb-6 btn-floating waves-effect waves-light purple lightrn-1 btndelete" onclick="delete"  href="/Product/delete/@i.id" >
+                                                               <i class="material-icons">clear</i>
+                                                              </a>                                                 
+                                                            </td>
+
+                                                     </tr>
+                                                         }
+                                                                                                             
+                                </tbody>                                                   
+                            </table>
+                           </div>
+
+
+                            <div class="dataTables_paginate paging_simple_number s" id="multi_select_paginate">
+                                <span>
+                                @{
+                                    BLL.bllproduct blp1= new BLL.bllproduct();
+                                    int f1 = blp1.gettotal();
+                                    int count1;
+                                    if (f1 % 10 == 0) count1 = f1 / 10;
+                                    else count1= (f1 / 10) + 1;
+                                   
+                                 
+                                        <a class="paginate_button previous disabled" aria-controls="multi select" data-dt-idx=0 tabindex="-1" id="multi-select_previous" href=@Url.Action("getskip","Product")>قبلی                  
+                                        </a>
+                                    
+                                }
+                                                                        </span>
+                                <span>
+                                    @{
+                                        BLL.bllproduct blp= new BLL.bllproduct();
+                                        int f = blp.gettotal();
+                                        int count;
+                                        if (f % 10 == 0) count = f / 10;
+                                        else count= (f / 10) + 1;
+                                        for(var i = 0; i < count; i++)
+                                        {
+            <a class="paginate-button" aria-controls="multi-select" data-dt-idx=@i tabindex="0" href=@Url.Action("getskip","Product",new{c=i})>@i</a>
+  
+                                        }
+
+                                    }
+                                    <span>
+                                        @{
+                                            BLL.bllproduct blp2= new BLL.bllproduct();
+                                        int f2 = blp2.gettotal();
+                                        int count2;
+                                        if (f1 % 10 == 0) count2 = f2 / 10;
+                                        else count2= (f2 / 10) + 1;
+                                            for (var i = 0; i < 1; i++)
+                                            {
+                                                
+                                            
+
+       <a class="paginate_button next" aria-controls="multi-select" data-dt-idx=@i tabindex="1" id="multi-select_next" href=@Url.Action("getskip","Product",new{c=i})>بعدی</a>
+                                            }
+       }
+       </span>
+       }
+</div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+ 
+ 
+    
+  
+
+
+
+ @section script
+ {
+
+    <script src="~/vendors/data-tables/js/jquery.dataTables.min.js"></script>
+    <script src="~/vendors/data-tables/extensions/responsive/js/dataTables.responsive.min.js"></script>
+    <script src="~/vendors/data-tables/js/dataTables.select.min.js"></script>    
+    <script src="~/js/scripts/data-tables.js"></script>
+    <script src="~/js/scripts/ui-chips.js"></script>
+    <script src="~/js/scripts/advance-ui-modals.js"></script>
+
+
+    <script>
+            $(document).ready(function myfunction(){
+               var idd;
+               var currentrow;
+
+               String.prototype.toEnglishDigits=function(){
+                   var num_dic={
+                             '۰':'0',
+                             '۱':'1',
+                             '۲':'2',
+                             '۳':'3',
+                             '۴':'4',
+                             '۵':'5',
+                             '۶':'6',
+                             '۷':'7',
+                             '۸':'8',
+                             '۹':'9',
+                   }
+                   return parseInt(this.replace(/[۰-۹]/g,function(w){
+                       return num_dic[w]
+                   }));
+               }
+
+              $("form#edittech").submit(function(e){
+                  e.preventDefault();
+
+                  var formData=new FormData(this);
+                  formData.append("id",idd);
+
+
+                  $.ajax({
+                      type:"post",
+                      enctype:"multipart/form-data",
+                      dataType:"json",
+                      url:"@Url.Action("update","Product")",
+                      data:formData,
+
+                      contentType:false,
+                      processData:false,
+                      complete:function myfunction(){
+
+                          currentrow.find("td:eq(1)").text($("#txt1").val());
+                          currentrow.find("td:eq(2)").text($("#txt2").val());
+                          currentrow.find("td:eq(3)").text($("#txt3").val());
+
+                          var filename=$('#txt4').val().split('\\').pop();
+                          currentrow.find('img').attr('src',"/images/product/"+filename);
+
+                      }
+                         
+               }); 
+               });
+
+                 $(".btnedit").click(function(){
+                   
+              currentrow=$(this).closest("tr");
+              idd=currentrow.find("td:eq(0)").text().toEnglishDigits();
+       
+              $("#txt1").val(currentrow.find("td:eq(1)").text());
+              $("#txt2").val(currentrow.find("td:eq(2)").text());
+              $("#txt3").val(currentrow.find("td:eq(3)").text()); 
+
+              }); 
+        
+                         
+         });
+    </script>
+    
+     //<script>
+
+          $(document).ready(function test(){
+
+        
+          $("#searchBtn").click(function(){
+               
+                   $.ajax({
+                   url:"/Product/Search",       
+                   data:{searchpro:$("#searchTextBox").val()},
+                   type:"get",
+
+                   success:function(data)
+                   {
+                   $("#placeholder").html(data);                   
+                    }
+            });
+          }); 
+
+          $(".btndelete").click(function(){
+             
+              $ajax({
+                  url:"/Product/delete",
+                  data:{id:$("txt0").val()},
+                  type:"get",
+
+                  success:function(data){
+                     currentrow=$(this).removed();
+                  }
+              });
+
+              $(".btndelete").click(function(){
+
+               function deleteproduct(id)
+          {
+           var statuse= confirm("آیا از حذف مطمئن هستید");
+
+           if(statuse)
+           {
+           window.location="/Product/delete/"+id;
+           }
+          }
+              });
+          });
+
+          
+
+          });
+    //</script>
+
+
+}          
+          
+    
+ 
+

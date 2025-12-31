@@ -1,0 +1,14 @@
+﻿@model List<Microsoft.AspNetCore.Identity.IdentityRole>
+@{
+    ViewData["Title"] = "AddRole";
+}
+<h1>AddRole</h1>
+<form asp-controller="ManageRole" asp-action="AddRole" method="post">
+    <div asp-validation-summary="ModelOnly"></div>
+    <div class="form-group">
+        <label class="control-label">Name:</label>
+      @*  <input class="form-control" asp-for="Name"/>
+       <span asp-validation-for="Name"></span>*@
+    </div>
+    <button type="button" class="btn btn-primary">submit</button>
+</form>
